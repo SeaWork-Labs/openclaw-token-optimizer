@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "OpenClaw Token Optimizer v3.2.0 — 面向 OpenClaw 代理的实用成本控制工具集。惰性上下文加载、Sonnet/Opus 感知路由、心跳调度。"
+}
